@@ -9,13 +9,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: 0006ddd4125aed94c8235c099e927c2c
   - enabled: 1
+    path: Assets/Scenes/Temple of Ramaganti Main Menu.unity
+    guid: 7a648e048e9c6334fbf4d114c74a6172
+  - enabled: 1
     path: Assets/Scenes/3DAG.unity
     guid: 3b1896e5dbfd5a0458351fe415ce144f
   - enabled: 1
     path: Assets/Scenes/Game Over.unity
     guid: 5c9b20712f4a2d04a8993b61aec59bdc
   - enabled: 1
-    path: Assets/Scenes/Other Main Menu.unity
-    guid: 7a648e048e9c6334fbf4d114c74a6172
+    path: Assets/Scenes/You Win.unity
+    guid: 8cc2bf666c973f3449103e30567bdcc7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -11,6 +11,7 @@ TagManager:
   - templeDoor
   - lava
   - templeBlockage
+  - Temple
   layers:
   - Default
   - TransparentFX

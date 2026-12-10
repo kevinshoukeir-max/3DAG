@@ -4,7 +4,7 @@ public class TextHints : MonoBehaviour
 {
     public static string message;
 
-    static TextHints textHint;
+    static Text textHint;
 
     public static bool textOn = false;
 
@@ -20,7 +20,7 @@ public class TextHints : MonoBehaviour
 
         textOn = false;
 
-        textHint.textOn = "";
+        textHint.text = "";
     }
 
     // Update is called once per frame

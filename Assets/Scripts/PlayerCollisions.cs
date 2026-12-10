@@ -69,7 +69,11 @@ public class PlayerCollisions : MonoBehaviour
         }
         if (hit.gameObject.CompareTag("lava"))
         {
-            SceneManager.LoadScene(1);
+            SceneManager.LoadScene(2);
+        }
+        if (hit.gameObject.CompareTag("Temple"))
+        {
+            SceneManager.LoadScene(3);
         }
         else if(hit.gameObject.CompareTag("templeBlockage") && PickupCollect.pickupAmount < 2)
         {
@@ -121,6 +125,10 @@ public class PlayerCollisions : MonoBehaviour
 
             audio.PlayOneShot(pickupCollectSound);
 
+            Destroy(coll.gameObject);
+        }
+        if(coll.gameObject.CompareTag("templeBlockage") && PickupCollect.pickupAmount >= 2)
+        {
             Destroy(coll.gameObject);
         }
     }
