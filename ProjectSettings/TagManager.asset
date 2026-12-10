@@ -8,6 +8,8 @@ TagManager:
   - CinemachineTarget
   - houseDoor
   - pickup
+  - templeDoor
+  - lava
   layers:
   - Default
   - TransparentFX
