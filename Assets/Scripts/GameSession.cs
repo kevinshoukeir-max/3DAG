@@ -21,7 +21,7 @@ public class GameSession : MonoBehaviour
 
         Cursor.visible = false;
         
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(0);
     }
 
     public void QuitGame()
@@ -33,6 +33,10 @@ public class GameSession : MonoBehaviour
     {
         Time.timeScale = 1;
         
-        SceneManager.LoadScene(1);
+        Cursor.lockState = CursorLockMode.Locked;
+
+        Cursor.visible = false;
+
+        SceneManager.LoadScene(0);
     }
 }

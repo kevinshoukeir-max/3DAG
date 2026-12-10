@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerCollisions : MonoBehaviour
 {
@@ -65,6 +66,18 @@ public class PlayerCollisions : MonoBehaviour
         {
             // print("Hit the door!");
             OpenDoor();
+        }
+        if (hit.gameObject.CompareTag("lava"))
+        {
+            SceneManager.LoadScene(1);
+        }
+        else if(hit.gameObject.CompareTag("templeBlockage") && PickupCollect.pickupAmount < 2)
+        {
+            PickupCollect.hud.enabled = true;
+            
+            TextHints.message = "A mysterious force blocks the way. Find both keys to progress!";
+            
+            TextHints.textOn = true;
         }
     }
 

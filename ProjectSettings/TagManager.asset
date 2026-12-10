@@ -10,6 +10,7 @@ TagManager:
   - pickup
   - templeDoor
   - lava
+  - templeBlockage
   layers:
   - Default
   - TransparentFX
